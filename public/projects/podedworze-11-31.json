@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "id": "podedworze-11-31",
+  "name": "Podedworze 11 – Mieszkanie nr 31",
+  "north": 213,
+  "location": {
+    "latitude": 50.033,
+    "longitude": 19.997,
+    "timeZone": "Europe/Warsaw"
+  },
+  "floors": [
+    {
+      "id": "pietro-1",
+      "name": "First floor",
+      "elevation": 0,
+      "height": 2.7,
+      "walls": [
+        {
+          "id": "w-north",
+          "start": [0.908, 6.583],
+          "end": [8.65, 6.583],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-corridor-east",
+          "start": [8.65, 6.583],
+          "end": [8.65, 8.638],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-entrance-south",
+          "start": [8.65, 8.638],
+          "end": [11.9, 8.638],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-entrance-east",
+          "start": [11.9, 6.75],
+          "end": [11.9, 8.638],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-hall-north",
+          "start": [11.9, 6.75],
+          "end": [14.194, 6.75],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-living-west",
+          "start": [14.194, 6.75],
+          "end": [14.194, 1.804],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-living-north",
+          "start": [14.194, 1.804],
+          "end": [18.041, 1.804],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-living-east",
+          "start": [18.041, 1.804],
+          "end": [18.041, 9.092],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-kitchen-south",
+          "start": [18.041, 9.092],
+          "end": [14.851, 9.092],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-room-5-east",
+          "start": [14.851, 8.447],
+          "end": [14.851, 13.441],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-south-east",
+          "start": [14.851, 13.441],
+          "end": [10.573, 13.441],
+          "thickness": 0.4,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-bay-east",
+          "start": [10.573, 13.441],
+          "end": [10.573, 14.456],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-bay-south",
+          "start": [10.573, 14.456],
+          "end": [7.013, 14.456],
+          "thickness": 0.29,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-bay-west",
+          "start": [7.013, 14.456],
+          "end": [7.013, 13.441],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-south-west",
+          "start": [7.013, 13.441],
+          "end": [0.239, 13.441],
+          "thickness": 0.4,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-west",
+          "start": [0.239, 13.441],
+          "end": [0.239, 9.594],
+          "thickness": 0.4,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-loggia-south",
+          "start": [0.239, 9.594],
+          "end": [2.389, 9.594],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-loggia-east",
+          "start": [2.389, 9.594],
+          "end": [2.389, 6.583],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-balcony-pier",
+          "start": [14.755, 0.119],
+          "end": [14.755, 1.804],
+          "thickness": 0.84,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-room-2-east",
+          "start": [5.556, 6.583],
+          "end": [5.556, 10.012],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-room-2-3",
+          "start": [5.317, 10.012],
+          "end": [5.317, 13.441],
+          "thickness": 0.1,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-bathroom-south",
+          "start": [5.556, 8.698],
+          "end": [8.65, 8.698],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-hall-south",
+          "start": [5.317, 10.012],
+          "end": [11.9, 10.012],
+          "thickness": 0.1,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-closet-west",
+          "start": [8.029, 10.012],
+          "end": [8.029, 10.609],
+          "thickness": 0.08,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-closet-east",
+          "start": [9.677, 10.012],
+          "end": [9.677, 10.609],
+          "thickness": 0.08,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-closet-south",
+          "start": [8.029, 10.609],
+          "end": [9.677, 10.609],
+          "thickness": 0.08,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-room-3-4",
+          "start": [8.793, 10.609],
+          "end": [8.793, 14.456],
+          "thickness": 0.1,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-room-4-5",
+          "start": [11.9, 10.012],
+          "end": [11.9, 13.441],
+          "thickness": 0.24,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-room-5-north",
+          "start": [11.9, 10.012],
+          "end": [13.094, 10.012],
+          "thickness": 0.1,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-wc-west",
+          "start": [13.094, 8.447],
+          "end": [13.094, 10.012],
+          "thickness": 0.1,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-wc-north",
+          "start": [13.094, 8.447],
+          "end": [14.851, 8.447],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-wc-south",
+          "start": [13.094, 9.797],
+          "end": [14.851, 9.797],
+          "thickness": 0.12,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-shaft-bathroom",
+          "start": [5.556, 7.025],
+          "end": [6.703, 7.025],
+          "thickness": 0.66,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-shaft-kitchen",
+          "start": [14.743, 8.674],
+          "end": [15.651, 8.674],
+          "thickness": 0.6,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        },
+        {
+          "id": "w-shaft-living",
+          "start": [17.622, 6.081],
+          "end": [17.622, 7.013],
+          "thickness": 0.6,
+          "materials": {
+            "left": "paint-white",
+            "right": "paint-white"
+          }
+        }
+      ],
+      "openings": [
+        {
+          "id": "door-entrance-west",
+          "wallId": "w-entrance-south",
+          "offset": 0.201,
+          "kind": "door",
+          "width": 0.9,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "end",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "door-entrance-east",
+          "wallId": "w-entrance-east",
+          "offset": 0.261,
+          "kind": "door",
+          "width": 0.9,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "start",
+            "opensTo": "left"
+          }
+        },
+        {
+          "id": "door-bathroom",
+          "wallId": "w-bathroom-south",
+          "offset": 1.428,
+          "kind": "door",
+          "width": 0.8,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "start",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "door-room-2",
+          "wallId": "w-room-2-east",
+          "offset": 2.42,
+          "kind": "door",
+          "width": 0.8,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "end",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "door-room-3",
+          "wallId": "w-hall-south",
+          "offset": 1.715,
+          "kind": "door",
+          "width": 0.8,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "end",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "closet-hall",
+          "wallId": "w-hall-south",
+          "offset": 2.76,
+          "width": 1.553,
+          "kind": "door",
+          "height": 2.4,
+          "sillHeight": 0
+        },
+        {
+          "id": "door-room-4",
+          "wallId": "w-hall-south",
+          "offset": 4.552,
+          "kind": "door",
+          "width": 0.8,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "start",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "door-room-5",
+          "wallId": "w-room-5-north",
+          "offset": 0.215,
+          "kind": "door",
+          "width": 0.8,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "end",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "door-wc",
+          "wallId": "w-wc-west",
+          "offset": 0.162,
+          "kind": "door",
+          "width": 0.8,
+          "height": 2.02,
+          "sillHeight": 0,
+          "door": {
+            "hinge": "start",
+            "opensTo": "right"
+          }
+        },
+        {
+          "id": "window-living-balcony",
+          "wallId": "w-living-north",
+          "offset": 0.98,
+          "width": 2.7,
+          "kind": "window",
+          "height": 2.2,
+          "sillHeight": 0
+        },
+        {
+          "id": "window-loggia-east",
+          "wallId": "w-loggia-east",
+          "offset": 0.072,
+          "width": 2.545,
+          "kind": "window",
+          "height": 2.2,
+          "sillHeight": 0
+        },
+        {
+          "id": "window-loggia-south",
+          "wallId": "w-loggia-south",
+          "offset": 0.239,
+          "width": 1.84,
+          "kind": "window",
+          "height": 2.2,
+          "sillHeight": 0
+        },
+        {
+          "id": "window-room-2-balcony",
+          "wallId": "w-south-west",
+          "offset": 3.059,
+          "width": 1.541,
+          "kind": "window",
+          "height": 2.2,
+          "sillHeight": 0
+        },
+        {
+          "id": "window-room-3",
+          "wallId": "w-bay-west",
+          "offset": 0.167,
+          "width": 0.645,
+          "kind": "window",
+          "height": 2.2,
+          "sillHeight": 0
+        },
+        {
+          "id": "window-room-4",
+          "wallId": "w-bay-east",
+          "offset": 0.203,
+          "width": 0.645,
+          "kind": "window",
+          "height": 2.2,
+          "sillHeight": 0
+        },
+        {
+          "id": "window-room-5",
+          "wallId": "w-south-east",
+          "offset": 0.872,
+          "width": 1.517,
+          "kind": "window",
+          "height": 1.5,
+          "sillHeight": 0.85
+        }
+      ],
+      "rooms": [
+        {
+          "id": "room-przedpokoj",
+          "name": "Hall",
+          "polygon": [
+            [5.627, 8.757],
+            [12.019, 8.757],
+            [12.019, 6.87],
+            [14.313, 6.87],
+            [14.313, 8.375],
+            [13.035, 8.375],
+            [13.035, 9.964],
+            [9.63, 9.964],
+            [9.63, 10.562],
+            [8.076, 10.562],
+            [8.076, 9.964],
+            [5.627, 9.964]
+          ],
+          "floorMaterial": "wood-oak-natural"
+        },
+        {
+          "id": "room-pokoj-dzienny-2",
+          "name": "Day room",
+          "polygon": [
+            [2.461, 6.703],
+            [5.484, 6.703],
+            [5.484, 10.072],
+            [5.257, 10.072],
+            [5.257, 13.238],
+            [0.43, 13.238],
+            [0.43, 9.665],
+            [2.461, 9.665]
+          ],
+          "floorMaterial": "wood-oak-natural"
+        },
+        {
+          "id": "room-pokoj-3",
+          "name": "Room 3",
+          "polygon": [
+            [5.376, 10.072],
+            [7.981, 10.072],
+            [7.981, 10.669],
+            [8.734, 10.669],
+            [8.734, 14.313],
+            [7.085, 14.313],
+            [7.085, 13.238],
+            [5.376, 13.238]
+          ],
+          "floorMaterial": "wood-oak-natural"
+        },
+        {
+          "id": "room-pokoj-4",
+          "name": "Room 4",
+          "polygon": [
+            [8.853, 10.669],
+            [9.618, 10.669],
+            [9.618, 10.072],
+            [11.78, 10.072],
+            [11.78, 13.238],
+            [10.502, 13.238],
+            [10.502, 14.313],
+            [8.853, 14.313]
+          ],
+          "floorMaterial": "wood-oak-natural"
+        },
+        {
+          "id": "room-pokoj-5",
+          "name": "Room 5",
+          "polygon": [
+            [12.019, 10.072],
+            [13.154, 10.072],
+            [13.154, 9.869],
+            [14.731, 9.869],
+            [14.731, 13.238],
+            [12.019, 13.238]
+          ],
+          "floorMaterial": "wood-oak-natural"
+        },
+        {
+          "id": "room-wc",
+          "name": "WC",
+          "polygon": [
+            [13.154, 8.519],
+            [14.731, 8.519],
+            [14.731, 9.725],
+            [13.154, 9.725]
+          ],
+          "floorMaterial": "tile-grey-concrete"
+        },
+        {
+          "id": "room-pokoj-dzienny-7",
+          "name": "Living room with kitchenette",
+          "polygon": [
+            [14.313, 1.924],
+            [17.921, 1.924],
+            [17.921, 6.081],
+            [17.324, 6.081],
+            [17.324, 7.013],
+            [17.921, 7.013],
+            [17.921, 8.973],
+            [15.651, 8.973],
+            [15.651, 8.375],
+            [14.313, 8.375]
+          ],
+          "floorMaterial": "wood-oak-natural"
+        },
+        {
+          "id": "room-lazienka",
+          "name": "Bathroom",
+          "polygon": [
+            [6.703, 6.703],
+            [8.53, 6.703],
+            [8.53, 8.626],
+            [5.627, 8.626],
+            [5.627, 7.372],
+            [6.703, 7.372]
+          ],
+          "floorMaterial": "tile-grey-concrete"
+        },
+        {
+          "id": "room-loggia",
+          "name": "Balcony",
+          "polygon": [
+            [0.777, 6.703],
+            [2.318, 6.703],
+            [2.318, 9.522],
+            [0.096, 9.522],
+            [0.096, 7.885],
+            [0.777, 7.109]
+          ],
+          "floorMaterial": "tile-grey-concrete",
+          "outdoor": true
+        },
+        {
+          "id": "room-balkon-south",
+          "name": "Balcony",
+          "polygon": [
+            [0.096, 13.68],
+            [6.882, 13.68],
+            [6.882, 14.576],
+            [0.096, 14.576]
+          ],
+          "floorMaterial": "tile-grey-concrete",
+          "outdoor": true
+        },
+        {
+          "id": "room-balkon-north",
+          "name": "Balcony",
+          "polygon": [
+            [15.257, 0.048],
+            [18.136, 0.048],
+            [18.136, 1.661],
+            [15.257, 1.661]
+          ],
+          "floorMaterial": "tile-grey-concrete",
+          "outdoor": true
+        }
+      ],
+      "furniture": [
+        {
+          "id": "bed-room-2",
+          "type": "bed",
+          "position": [1.446, 11.804],
+          "rotation": 90,
+          "params": {
+            "width": 1.4,
+            "length": 2.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "nightstand-room-2-n",
+          "type": "table",
+          "position": [0.657, 10.848],
+          "rotation": 0,
+          "params": {
+            "width": 0.45,
+            "depth": 0.45,
+            "height": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "nightstand-room-2-s",
+          "type": "table",
+          "position": [0.657, 12.748],
+          "rotation": 0,
+          "params": {
+            "width": 0.45,
+            "depth": 0.45,
+            "height": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "desk-room-2-w",
+          "type": "desk",
+          "position": [3.644, 6.953],
+          "rotation": 0,
+          "params": {
+            "width": 1.2,
+            "depth": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "desk-room-2-e",
+          "type": "desk",
+          "position": [4.839, 6.953],
+          "rotation": 0,
+          "params": {
+            "width": 1.2,
+            "depth": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "chair-room-2-w",
+          "type": "chair",
+          "position": [3.644, 7.407],
+          "rotation": 180,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "chair-room-2-e",
+          "type": "chair",
+          "position": [4.839, 7.407],
+          "rotation": 180,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "wardrobe-room-2",
+          "type": "wardrobe",
+          "position": [4.958, 11.601],
+          "rotation": -90,
+          "params": {
+            "width": 3.2,
+            "depth": 0.6,
+            "doors": 4
+          },
+          "materials": {}
+        },
+        {
+          "id": "armchair-room-2-n",
+          "type": "sofa",
+          "position": [4.062, 10.454],
+          "rotation": -45,
+          "params": {
+            "width": 0.8,
+            "depth": 0.8,
+            "height": 0.8
+          },
+          "materials": {}
+        },
+        {
+          "id": "armchair-room-2-s",
+          "type": "sofa",
+          "position": [3.644, 11.876],
+          "rotation": 180,
+          "params": {
+            "width": 0.8,
+            "depth": 0.8,
+            "height": 0.8
+          },
+          "materials": {}
+        },
+        {
+          "id": "side-table-room-2",
+          "type": "table",
+          "position": [3.644, 11.075],
+          "rotation": 0,
+          "params": {
+            "width": 0.45,
+            "depth": 0.45,
+            "height": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "wardrobe-room-3",
+          "type": "wardrobe",
+          "position": [6.177, 10.358],
+          "rotation": 0,
+          "params": {
+            "width": 1.6,
+            "depth": 0.55,
+            "doors": 2
+          },
+          "materials": {}
+        },
+        {
+          "id": "bed-room-3",
+          "type": "bed",
+          "position": [5.83, 12.21],
+          "rotation": 180,
+          "params": {
+            "width": 0.9,
+            "length": 2.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "desk-room-3",
+          "type": "desk",
+          "position": [8.399, 12.222],
+          "rotation": -90,
+          "params": {
+            "width": 1.2,
+            "depth": 0.6
+          },
+          "materials": {}
+        },
+        {
+          "id": "chair-room-3",
+          "type": "chair",
+          "position": [7.885, 12.222],
+          "rotation": 90,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "armchair-room-3",
+          "type": "sofa",
+          "position": [8.387, 13.74],
+          "rotation": -90,
+          "params": {
+            "width": 0.8,
+            "depth": 0.8,
+            "height": 0.8
+          },
+          "materials": {}
+        },
+        {
+          "id": "side-table-room-3",
+          "type": "table",
+          "position": [7.587, 13.74],
+          "rotation": 0,
+          "params": {
+            "width": 0.45,
+            "depth": 0.45,
+            "height": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "wardrobe-room-4",
+          "type": "wardrobe",
+          "position": [11.231, 10.358],
+          "rotation": 0,
+          "params": {
+            "width": 1.05,
+            "depth": 0.55,
+            "doors": 2
+          },
+          "materials": {}
+        },
+        {
+          "id": "bed-room-4",
+          "type": "bed",
+          "position": [11.326, 12.21],
+          "rotation": 180,
+          "params": {
+            "width": 0.9,
+            "length": 2.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "desk-room-4",
+          "type": "desk",
+          "position": [9.2, 12.222],
+          "rotation": 90,
+          "params": {
+            "width": 1.2,
+            "depth": 0.6
+          },
+          "materials": {}
+        },
+        {
+          "id": "chair-room-4",
+          "type": "chair",
+          "position": [9.713, 12.222],
+          "rotation": -90,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "armchair-room-4",
+          "type": "sofa",
+          "position": [9.2, 13.74],
+          "rotation": 90,
+          "params": {
+            "width": 0.8,
+            "depth": 0.8,
+            "height": 0.8
+          },
+          "materials": {}
+        },
+        {
+          "id": "side-table-room-4",
+          "type": "table",
+          "position": [10.036, 13.74],
+          "rotation": 0,
+          "params": {
+            "width": 0.45,
+            "depth": 0.45,
+            "height": 0.5
+          },
+          "materials": {}
+        },
+        {
+          "id": "wardrobe-room-5",
+          "type": "wardrobe",
+          "position": [13.907, 10.155],
+          "rotation": 0,
+          "params": {
+            "width": 1.6,
+            "depth": 0.55,
+            "doors": 2
+          },
+          "materials": {}
+        },
+        {
+          "id": "bed-room-5",
+          "type": "bed",
+          "position": [14.265, 12.234],
+          "rotation": 180,
+          "params": {
+            "width": 0.9,
+            "length": 2.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "desk-room-5",
+          "type": "desk",
+          "position": [12.581, 12.927],
+          "rotation": 180,
+          "params": {
+            "width": 1.1,
+            "depth": 0.6
+          },
+          "materials": {}
+        },
+        {
+          "id": "chair-room-5",
+          "type": "chair",
+          "position": [12.581, 12.425],
+          "rotation": 0,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "bathtub-bathroom",
+          "type": "bathtub",
+          "position": [8.184, 7.491],
+          "rotation": 90,
+          "params": {
+            "width": 1.6,
+            "depth": 0.7
+          },
+          "materials": {}
+        },
+        {
+          "id": "toilet-bathroom",
+          "type": "toilet",
+          "position": [7.145, 7.049],
+          "rotation": 0,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "washbasin-bathroom",
+          "type": "washbasin",
+          "position": [6.631, 8.423],
+          "rotation": 180,
+          "params": {
+            "width": 0.55,
+            "depth": 0.4
+          },
+          "materials": {}
+        },
+        {
+          "id": "washer-bathroom",
+          "type": "washing-machine",
+          "position": [5.95, 7.885],
+          "rotation": 90,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "toilet-wc",
+          "type": "toilet",
+          "position": [14.432, 9.152],
+          "rotation": -90,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "washbasin-wc",
+          "type": "washbasin",
+          "position": [13.536, 9.582],
+          "rotation": 180,
+          "params": {
+            "width": 0.45,
+            "depth": 0.3
+          },
+          "materials": {}
+        },
+        {
+          "id": "wardrobe-hall-closet",
+          "type": "wardrobe",
+          "position": [8.853, 10.275],
+          "rotation": 180,
+          "params": {
+            "width": 1.55,
+            "depth": 0.6,
+            "doors": 2
+          },
+          "materials": {}
+        },
+        {
+          "id": "wardrobe-hall-east",
+          "type": "wardrobe",
+          "position": [14.337, 8.076],
+          "rotation": 180,
+          "params": {
+            "width": 2.6,
+            "depth": 0.6,
+            "doors": 4
+          },
+          "materials": {}
+        },
+        {
+          "id": "sofa-living",
+          "type": "sofa",
+          "position": [17.563, 3.62],
+          "rotation": -90,
+          "params": {
+            "width": 1.9,
+            "depth": 0.75
+          },
+          "materials": {}
+        },
+        {
+          "id": "armchair-living",
+          "type": "sofa",
+          "position": [16.547, 2.413],
+          "rotation": 0,
+          "params": {
+            "width": 0.8,
+            "depth": 0.8,
+            "height": 0.8
+          },
+          "materials": {}
+        },
+        {
+          "id": "coffee-table-living",
+          "type": "table",
+          "position": [16.667, 3.345],
+          "rotation": 0,
+          "params": {
+            "width": 0.6,
+            "depth": 0.6,
+            "height": 0.45
+          },
+          "materials": {}
+        },
+        {
+          "id": "tv-living",
+          "type": "tv-unit",
+          "position": [14.6, 3.286],
+          "rotation": 90,
+          "params": {
+            "width": 1.2,
+            "depth": 0.4
+          },
+          "materials": {}
+        },
+        {
+          "id": "table-living",
+          "type": "table",
+          "position": [15.52, 4.922],
+          "rotation": 0,
+          "params": {
+            "width": 1.9,
+            "depth": 0.8
+          },
+          "materials": {}
+        },
+        {
+          "id": "chair-living-n1",
+          "type": "chair",
+          "position": [14.886, 4.48],
+          "rotation": 0,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "chair-living-n2",
+          "type": "chair",
+          "position": [15.484, 4.48],
+          "rotation": 0,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "chair-living-n3",
+          "type": "chair",
+          "position": [16.081, 4.48],
+          "rotation": 0,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "chair-living-s1",
+          "type": "chair",
+          "position": [14.886, 5.376],
+          "rotation": 180,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "chair-living-s2",
+          "type": "chair",
+          "position": [15.484, 5.376],
+          "rotation": 180,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "chair-living-s3",
+          "type": "chair",
+          "position": [16.081, 5.376],
+          "rotation": 180,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "island-living",
+          "type": "kitchen-counter",
+          "position": [16.631, 6.726],
+          "rotation": 0,
+          "params": {
+            "width": 1.3,
+            "depth": 0.6
+          },
+          "materials": {}
+        },
+        {
+          "id": "stool-living-1",
+          "type": "chair",
+          "position": [16.284, 6.249],
+          "rotation": 0,
+          "params": {
+            "seatHeight": 0.75,
+            "height": 1.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "stool-living-2",
+          "type": "chair",
+          "position": [16.941, 6.249],
+          "rotation": 0,
+          "params": {
+            "seatHeight": 0.75,
+            "height": 1.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "counter-east",
+          "type": "kitchen-counter",
+          "position": [17.622, 7.993],
+          "rotation": -90,
+          "params": {
+            "width": 1.96,
+            "hobOffset": 0.36,
+            "sinkOffset": 1.0
+          },
+          "materials": {}
+        },
+        {
+          "id": "counter-south",
+          "type": "kitchen-counter",
+          "position": [16.786, 8.674],
+          "rotation": 180,
+          "params": {
+            "width": 1.08
+          },
+          "materials": {}
+        },
+        {
+          "id": "fridge-kitchen",
+          "type": "fridge",
+          "position": [15.95, 8.662],
+          "rotation": 180,
+          "params": {},
+          "materials": {}
+        },
+        {
+          "id": "hood-kitchen",
+          "type": "cooker-hood",
+          "position": [17.682, 7.372],
+          "rotation": -90,
+          "params": {
+            "chimney": 1.07
+          },
+          "materials": {},
+          "elevation": 1.55
+        },
+        {
+          "id": "wall-cabinets-east",
+          "type": "wall-cabinet",
+          "position": [17.747, 8.345],
+          "rotation": -90,
+          "params": {
+            "width": 1.25
+          },
+          "materials": {},
+          "elevation": 1.45
+        },
+        {
+          "id": "wall-cabinets-south",
+          "type": "wall-cabinet",
+          "position": [16.906, 8.798],
+          "rotation": 180,
+          "params": {
+            "width": 1.31
+          },
+          "materials": {},
+          "elevation": 1.45
+        },
+        {
+          "id": "lamp-przedpokoj",
+          "type": "pendant-lamp",
+          "position": [10.355, 8.962],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-pokoj-dzienny-2",
+          "type": "pendant-lamp",
+          "position": [3.237, 10.333],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-pokoj-3",
+          "type": "pendant-lamp",
+          "position": [7.133, 12.018],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-pokoj-4",
+          "type": "pendant-lamp",
+          "position": [10.256, 12.066],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-pokoj-5",
+          "type": "pendant-lamp",
+          "position": [13.395, 11.594],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-wc",
+          "type": "pendant-lamp",
+          "position": [13.943, 9.122],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-pokoj-dzienny-7",
+          "type": "pendant-lamp",
+          "position": [16.12, 5.316],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        },
+        {
+          "id": "lamp-lazienka",
+          "type": "pendant-lamp",
+          "position": [7.214, 7.757],
+          "elevation": 2.1,
+          "rotation": 0,
+          "params": {
+            "drop": 0.38
+          },
+          "materials": {}
+        }
+      ],
+      "railings": [
+        {
+          "id": "railing-loggia",
+          "points": [
+            [0.812, 6.726],
+            [0.812, 7.121],
+            [0.131, 7.909],
+            [0.131, 9.498]
+          ]
+        },
+        {
+          "id": "railing-balkon-south",
+          "points": [
+            [0.131, 13.68],
+            [0.131, 14.54],
+            [6.846, 14.54],
+            [6.846, 13.68]
+          ]
+        },
+        {
+          "id": "railing-balkon-north",
+          "points": [
+            [15.293, 0.084],
+            [18.1, 0.084],
+            [18.1, 1.661]
+          ]
+        }
+      ],
+      "planImage": {
+        "src": "projects/podedworze-11-31/pietro-1.png",
+        "bounds": [-0.239, -0.119, 18.399, 14.815]
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "warm-living",
+      "name": "Walnut living room",
+      "description": "Walnut floor and sage kitchen fronts in the living room with the kitchenette.",
+      "changes": [
+        {
+          "op": "update",
+          "id": "room-pokoj-dzienny-7",
+          "set": {
+            "floorMaterial": "wood-walnut"
+          }
+        },
+        {
+          "op": "update",
+          "id": "counter-east",
+          "set": {
+            "materials": {
+              "fronts": "paint-sage"
+            }
+          }
+        },
+        {
+          "op": "update",
+          "id": "counter-south",
+          "set": {
+            "materials": {
+              "fronts": "paint-sage"
+            }
+          }
+        },
+        {
+          "op": "update",
+          "id": "island-living",
+          "set": {
+            "materials": {
+              "fronts": "paint-sage"
+            }
+          }
+        },
+        {
+          "op": "update",
+          "id": "wall-cabinets-east",
+          "set": {
+            "materials": {
+              "fronts": "paint-sage"
+            }
+          }
+        },
+        {
+          "op": "update",
+          "id": "wall-cabinets-south",
+          "set": {
+            "materials": {
+              "fronts": "paint-sage"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
